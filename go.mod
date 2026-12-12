@@ -69,12 +69,12 @@ require (
 	github.com/libdns/vultr v1.0.0
 	github.com/libdns/westcn v0.1.0
 	github.com/miekg/dns v1.1.68
-	github.com/mjl-/bstore v0.0.10
 	github.com/mjl-/libdns-rfc2136 v0.0.0-20250417121826-6995a8b9ebb5
-	github.com/mjl-/sherpa v0.6.7
-	github.com/mjl-/sherpadoc v0.0.18
-	github.com/mjl-/sherpaprom v0.0.2
 	github.com/prometheus/client_golang v1.20.5
+	xmjl.nl/bstore v0.0.12
+	xmjl.nl/sherpa v0.7.0
+	xmjl.nl/sherpadoc v0.0.19
+	xmjl.nl/sherpaprom v0.0.3
 )
 
 require (
@@ -82,7 +82,6 @@ require (
 	cloud.google.com/go/auth/oauth2adapt v0.2.8 // indirect
 	github.com/felixge/httpsnoop v1.0.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
-	github.com/mjl-/sherpats v0.0.6 // indirect
 	golang.org/x/exp v0.0.0-20240506185415-9bf2ced13842 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 )
@@ -223,9 +222,10 @@ require (
 	k8s.io/utils v0.0.0-20230209194617-a36077c30491 // indirect
 	sigs.k8s.io/json v0.0.0-20221116044647-bc3834ca7abd // indirect
 	sigs.k8s.io/structured-merge-diff/v4 v4.2.3 // indirect
+	xmjl.nl/sherpats v0.0.7 // indirect
 )
 
 tool (
-	github.com/mjl-/sherpadoc/cmd/sherpadoc
-	github.com/mjl-/sherpats/cmd/sherpats
+	xmjl.nl/sherpadoc/cmd/sherpadoc
+	xmjl.nl/sherpats/cmd/sherpats
 )

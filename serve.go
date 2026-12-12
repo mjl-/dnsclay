@@ -32,9 +32,9 @@ import (
 	"github.com/prometheus/client_golang/prometheus/promauto"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	"github.com/mjl-/bstore"
-	"github.com/mjl-/sherpa"
-	"github.com/mjl-/sherpaprom"
+	"xmjl.nl/bstore"
+	"xmjl.nl/sherpa"
+	"xmjl.nl/sherpaprom"
 )
 
 //go:embed web/*

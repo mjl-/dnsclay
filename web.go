@@ -22,9 +22,9 @@ import (
 
 	"github.com/miekg/dns"
 
-	"github.com/mjl-/bstore"
-	"github.com/mjl-/sherpa"
-	"github.com/mjl-/sherpadoc"
+	"xmjl.nl/bstore"
+	"xmjl.nl/sherpa"
+	"xmjl.nl/sherpadoc"
 )
 
 // API is the webapi used by the admin frontend.

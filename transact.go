@@ -3,7 +3,7 @@ package main
 import (
 	"context"
 
-	"github.com/mjl-/bstore"
+	"xmjl.nl/bstore"
 )
 
 func _dbread(ctx context.Context, fn func(tx *bstore.Tx)) {

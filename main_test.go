@@ -22,8 +22,8 @@ import (
 	"github.com/libdns/libdns"
 	"github.com/miekg/dns"
 
-	"github.com/mjl-/bstore"
-	"github.com/mjl-/sherpa"
+	"xmjl.nl/bstore"
+	"xmjl.nl/sherpa"
 )
 
 var ctxbg = context.Background()

@@ -6,7 +6,7 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/mjl-/bstore"
+	"xmjl.nl/bstore"
 )
 
 var refreshReschedule = make(chan struct{}, 1)

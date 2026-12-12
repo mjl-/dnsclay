@@ -25,7 +25,7 @@ import (
 
 	"github.com/miekg/dns"
 
-	"github.com/mjl-/bstore"
+	"xmjl.nl/bstore"
 )
 
 type Provider struct {
