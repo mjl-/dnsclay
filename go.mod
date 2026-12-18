@@ -68,7 +68,7 @@ require (
 	github.com/libdns/totaluptime v1.0.1
 	github.com/libdns/vultr v1.0.0
 	github.com/libdns/westcn v0.1.0
-	github.com/miekg/dns v1.1.68
+	github.com/miekg/dns v1.1.74
 	github.com/mjl-/libdns-rfc2136 v0.0.0-20250417121826-6995a8b9ebb5
 	github.com/prometheus/client_golang v1.20.5
 	xmjl.nl/bstore v0.0.12
